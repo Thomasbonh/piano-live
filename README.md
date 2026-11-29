@@ -1,5 +1,7 @@
 # Piano Live
 
+> **Projet personnel.** L'application fonctionne entièrement dans le navigateur : pas de serveur, pas de compte, la progression reste en local (localStorage).
+
 Apprendre le piano au clavier MIDI, sur le principe de Flowkey : les notes
 descendent vers le clavier a l'ecran, le morceau **attend que tu joues la bonne
 touche** avant de continuer.
