@@ -2,6 +2,15 @@
 
 > **Projet personnel.** L'application fonctionne entièrement dans le navigateur : pas de serveur, pas de compte, la progression reste en local (localStorage).
 
+![Piano Live : les notes descendent vers le clavier, le morceau attend la bonne touche](docs/screenshot.png)
+
+**Stack** : React 19 · TypeScript · Vite · Web MIDI API · Web Audio API — 100 % navigateur, sans serveur.
+
+- **Mode Attente** : le morceau se fige jusqu'à ce que la bonne touche soit jouée ; puis **Tempo réel** et **Écoute**.
+- Main gauche / main droite / deux mains, vitesse réglable, **boucle A-B** sur un passage difficile.
+- Partition, doigtés, onglet **Cours** pour partir de zéro, statistiques de précision par séance.
+- Fonctionne avec un vrai piano en USB, le clavier de l'ordinateur ou la souris.
+
 Apprendre le piano au clavier MIDI, sur le principe de Flowkey : les notes
 descendent vers le clavier a l'ecran, le morceau **attend que tu joues la bonne
 touche** avant de continuer.
